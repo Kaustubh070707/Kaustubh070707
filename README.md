@@ -33,7 +33,7 @@
 
 ## Background
 
-B.Tech, IIT (BHU) Varanasi (2021–2025). One year as a Data Engineer at Octro.
+B.Tech, IIT (BHU) Varanasi (2021–2025).
 
 ---
 
