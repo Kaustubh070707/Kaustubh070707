@@ -2,7 +2,7 @@
 
 **AI Engineer & Data Engineer** — RAG and agents with evals, and data pipelines that run in production.
 
-📍 Lucknow, India · Open to **Data Engineer / AI Engineer** roles — Remote preferred, also open to major Indian tech cities · [LinkedIn](https://www.linkedin.com/in/kaustubh-shukla-54024a369)
+📍 Lucknow, India · Open to **Data Engineer / AI Engineer**
 
 ## What I do
 
