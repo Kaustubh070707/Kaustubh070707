@@ -1,0 +1,389 @@
+{
+  "call_id": "demo-001",
+  "transcript": {
+    "call_id": "demo-001",
+    "text": "AGENT: Thank you for calling. How can I help today?\nCALLER: I started Cardivane last week and developed a rash. Please send medical information and follow up tomorrow.\nAGENT: I will document that and route it for safety review.",
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Thank you for calling. How can I help today?",
+        "start": 0,
+        "end": 51
+      },
+      {
+        "speaker": "caller",
+        "text": "I started Cardivane last week and developed a rash. Please send medical information and follow up tomorrow.",
+        "start": 52,
+        "end": 167
+      },
+      {
+        "speaker": "agent",
+        "text": "I will document that and route it for safety review.",
+        "start": 168,
+        "end": 227
+      }
+    ],
+    "metadata": {
+      "channel": "voice",
+      "language": "en"
+    }
+  },
+  "extraction": {
+    "intent": "adverse_event_report",
+    "intent_evidence": [
+      {
+        "start": 62,
+        "end": 110,
+        "text": "started Cardivane last week and developed a rash"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "rash"
+      }
+    ],
+    "signals": {
+      "adverse_event": {
+        "name": "adverse_event",
+        "present": true,
+        "confidence": 0.96,
+        "evidence": [
+          {
+            "start": 62,
+            "end": 110,
+            "text": "started Cardivane last week and developed a rash"
+          },
+          {
+            "start": 106,
+            "end": 110,
+            "text": "rash"
+          }
+        ]
+      },
+      "off_label": {
+        "name": "off_label",
+        "present": false,
+        "confidence": 0.82,
+        "evidence": []
+      },
+      "medical_info_request": {
+        "name": "medical_info_request",
+        "present": true,
+        "confidence": 0.96,
+        "evidence": [
+          {
+            "start": 112,
+            "end": 143,
+            "text": "Please send medical information"
+          },
+          {
+            "start": 124,
+            "end": 143,
+            "text": "medical information"
+          }
+        ]
+      },
+      "escalation": {
+        "name": "escalation",
+        "present": false,
+        "confidence": 0.82,
+        "evidence": []
+      },
+      "follow_up_required": {
+        "name": "follow_up_required",
+        "present": true,
+        "confidence": 0.96,
+        "evidence": [
+          {
+            "start": 112,
+            "end": 123,
+            "text": "Please send"
+          },
+          {
+            "start": 148,
+            "end": 157,
+            "text": "follow up"
+          },
+          {
+            "start": 158,
+            "end": 166,
+            "text": "tomorrow"
+          }
+        ]
+      },
+      "prior_authorization": {
+        "name": "prior_authorization",
+        "present": false,
+        "confidence": 0.82,
+        "evidence": []
+      },
+      "enrollment": {
+        "name": "enrollment",
+        "present": false,
+        "confidence": 0.82,
+        "evidence": []
+      },
+      "adherence": {
+        "name": "adherence",
+        "present": false,
+        "confidence": 0.82,
+        "evidence": []
+      }
+    },
+    "follow_ups": [
+      {
+        "action": "review_and_complete_requested_follow_up",
+        "evidence": {
+          "start": 112,
+          "end": 123,
+          "text": "Please send"
+        },
+        "status": "open"
+      },
+      {
+        "action": "review_and_complete_requested_follow_up",
+        "evidence": {
+          "start": 148,
+          "end": 157,
+          "text": "follow up"
+        },
+        "status": "open"
+      },
+      {
+        "action": "review_and_complete_requested_follow_up",
+        "evidence": {
+          "start": 158,
+          "end": 166,
+          "text": "tomorrow"
+        },
+        "status": "open"
+      }
+    ],
+    "sentiment": "neutral",
+    "uncertainty": false
+  },
+  "drug_name_findings": [
+    {
+      "mention": "Cardivane",
+      "status": "approved",
+      "matched_approved_name": "Cardivane",
+      "similarity": 1.0,
+      "evidence": {
+        "start": 70,
+        "end": 79,
+        "text": "Cardivane"
+      }
+    }
+  ],
+  "grounding": {
+    "total_claims": 3,
+    "unsupported_claims": 0,
+    "unsupported_claim_rate": 0.0,
+    "crm_write_allowed": true,
+    "claims": [
+      {
+        "claim_id": "claim-adverse_event",
+        "text": "A possible adverse event was mentioned and requires safety review.",
+        "supported": true,
+        "support_reason": "exact transcript span citation",
+        "citations": [
+          {
+            "start": 62,
+            "end": 110,
+            "text": "started Cardivane last week and developed a rash"
+          },
+          {
+            "start": 106,
+            "end": 110,
+            "text": "rash"
+          }
+        ]
+      },
+      {
+        "claim_id": "claim-medical_info_request",
+        "text": "Medical information was requested.",
+        "supported": true,
+        "support_reason": "exact transcript span citation",
+        "citations": [
+          {
+            "start": 112,
+            "end": 143,
+            "text": "Please send medical information"
+          },
+          {
+            "start": 124,
+            "end": 143,
+            "text": "medical information"
+          }
+        ]
+      },
+      {
+        "claim_id": "claim-follow_up_required",
+        "text": "A follow-up action was requested.",
+        "supported": true,
+        "support_reason": "exact transcript span citation",
+        "citations": [
+          {
+            "start": 112,
+            "end": 123,
+            "text": "Please send"
+          },
+          {
+            "start": 148,
+            "end": 157,
+            "text": "follow up"
+          },
+          {
+            "start": 158,
+            "end": 166,
+            "text": "tomorrow"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "required": true,
+    "priority": "critical",
+    "score": 100,
+    "reasons": [
+      "possible adverse event"
+    ],
+    "queue": "safety_review"
+  },
+  "crm_record": {
+    "call_id": "demo-001",
+    "write_status": "blocked_for_review",
+    "intent": "adverse_event_report",
+    "summary_claims": [
+      {
+        "claim_id": "claim-adverse_event",
+        "text": "A possible adverse event was mentioned and requires safety review.",
+        "supported": true,
+        "support_reason": "exact transcript span citation",
+        "citations": [
+          {
+            "start": 62,
+            "end": 110,
+            "text": "started Cardivane last week and developed a rash"
+          },
+          {
+            "start": 106,
+            "end": 110,
+            "text": "rash"
+          }
+        ]
+      },
+      {
+        "claim_id": "claim-medical_info_request",
+        "text": "Medical information was requested.",
+        "supported": true,
+        "support_reason": "exact transcript span citation",
+        "citations": [
+          {
+            "start": 112,
+            "end": 143,
+            "text": "Please send medical information"
+          },
+          {
+            "start": 124,
+            "end": 143,
+            "text": "medical information"
+          }
+        ]
+      },
+      {
+        "claim_id": "claim-follow_up_required",
+        "text": "A follow-up action was requested.",
+        "supported": true,
+        "support_reason": "exact transcript span citation",
+        "citations": [
+          {
+            "start": 112,
+            "end": 123,
+            "text": "Please send"
+          },
+          {
+            "start": 148,
+            "end": 157,
+            "text": "follow up"
+          },
+          {
+            "start": 158,
+            "end": 166,
+            "text": "tomorrow"
+          }
+        ]
+      }
+    ],
+    "signals": {
+      "adverse_event": true,
+      "off_label": false,
+      "medical_info_request": true,
+      "escalation": false,
+      "follow_up_required": true,
+      "prior_authorization": false,
+      "enrollment": false,
+      "adherence": false
+    },
+    "follow_ups": [
+      {
+        "action": "review_and_complete_requested_follow_up",
+        "evidence": {
+          "start": 112,
+          "end": 123,
+          "text": "Please send"
+        },
+        "status": "open"
+      },
+      {
+        "action": "review_and_complete_requested_follow_up",
+        "evidence": {
+          "start": 148,
+          "end": 157,
+          "text": "follow up"
+        },
+        "status": "open"
+      },
+      {
+        "action": "review_and_complete_requested_follow_up",
+        "evidence": {
+          "start": 158,
+          "end": 166,
+          "text": "tomorrow"
+        },
+        "status": "open"
+      }
+    ],
+    "sentiment": "neutral",
+    "uncertainty": false,
+    "drug_name_findings": [
+      {
+        "mention": "Cardivane",
+        "status": "approved",
+        "matched_approved_name": "Cardivane",
+        "similarity": 1.0,
+        "evidence": {
+          "start": 70,
+          "end": 79,
+          "text": "Cardivane"
+        }
+      }
+    ],
+    "review": {
+      "required": true,
+      "priority": "critical",
+      "score": 100,
+      "reasons": [
+        "possible adverse event"
+      ],
+      "queue": "safety_review"
+    },
+    "source_metadata": {
+      "channel": "voice",
+      "language": "en"
+    }
+  },
+  "latency_ms": 3.705,
+  "estimated_cost_usd": 7.8e-05
+}
