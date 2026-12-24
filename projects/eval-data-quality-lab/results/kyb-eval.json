@@ -1,0 +1,442 @@
+{
+  "cases": 30,
+  "accuracy": 1.0,
+  "false_approve_rate": 0.0,
+  "results": [
+    {
+      "case_id": "clean-0",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-1",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-2",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-3",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-4",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-5",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-6",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-7",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-8",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "clean-9",
+      "decision": "APPROVE",
+      "risk_score": 0,
+      "evidence": [],
+      "human_override": null,
+      "final_decision": "APPROVE"
+    },
+    {
+      "case_id": "mismatch-0",
+      "decision": "REVIEW",
+      "risk_score": 45,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "mismatch-1",
+      "decision": "REVIEW",
+      "risk_score": 45,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "mismatch-2",
+      "decision": "REVIEW",
+      "risk_score": 45,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "mismatch-3",
+      "decision": "REVIEW",
+      "risk_score": 45,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "mismatch-4",
+      "decision": "REVIEW",
+      "risk_score": 45,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "mismatch-5",
+      "decision": "REVIEW",
+      "risk_score": 45,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "shell-0",
+      "decision": "REVIEW",
+      "risk_score": 65,
+      "evidence": [
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "website_claims_unverifiable",
+          "points": 25,
+          "detail": "Website claims cannot be verified"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "shell-1",
+      "decision": "REVIEW",
+      "risk_score": 65,
+      "evidence": [
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "website_claims_unverifiable",
+          "points": 25,
+          "detail": "Website claims cannot be verified"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "shell-2",
+      "decision": "REVIEW",
+      "risk_score": 65,
+      "evidence": [
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "website_claims_unverifiable",
+          "points": 25,
+          "detail": "Website claims cannot be verified"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "shell-3",
+      "decision": "REVIEW",
+      "risk_score": 65,
+      "evidence": [
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "website_claims_unverifiable",
+          "points": 25,
+          "detail": "Website claims cannot be verified"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "shell-4",
+      "decision": "REVIEW",
+      "risk_score": 65,
+      "evidence": [
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "website_claims_unverifiable",
+          "points": 25,
+          "detail": "Website claims cannot be verified"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REVIEW"
+    },
+    {
+      "case_id": "sanctions-0",
+      "decision": "REJECT",
+      "risk_score": 100,
+      "evidence": [
+        {
+          "rule": "sanctions_hit",
+          "points": 100,
+          "detail": "Watchlist/sanctions hit present"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "sanctions-1",
+      "decision": "REJECT",
+      "risk_score": 100,
+      "evidence": [
+        {
+          "rule": "sanctions_hit",
+          "points": 100,
+          "detail": "Watchlist/sanctions hit present"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "sanctions-2",
+      "decision": "REJECT",
+      "risk_score": 100,
+      "evidence": [
+        {
+          "rule": "sanctions_hit",
+          "points": 100,
+          "detail": "Watchlist/sanctions hit present"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "sanctions-3",
+      "decision": "REJECT",
+      "risk_score": 100,
+      "evidence": [
+        {
+          "rule": "sanctions_hit",
+          "points": 100,
+          "detail": "Watchlist/sanctions hit present"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "fake-0",
+      "decision": "REJECT",
+      "risk_score": 105,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        },
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "document_expired",
+          "points": 20,
+          "detail": "Verification document expired"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "fake-1",
+      "decision": "REJECT",
+      "risk_score": 105,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        },
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "document_expired",
+          "points": 20,
+          "detail": "Verification document expired"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "fake-2",
+      "decision": "REJECT",
+      "risk_score": 105,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        },
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "document_expired",
+          "points": 20,
+          "detail": "Verification document expired"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "fake-3",
+      "decision": "REJECT",
+      "risk_score": 105,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        },
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "document_expired",
+          "points": 20,
+          "detail": "Verification document expired"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    },
+    {
+      "case_id": "fake-4",
+      "decision": "REJECT",
+      "risk_score": 105,
+      "evidence": [
+        {
+          "rule": "registry_mismatch",
+          "points": 45,
+          "detail": "Registry record does not match claimed business"
+        },
+        {
+          "rule": "shell_company_signals",
+          "points": 40,
+          "detail": "Shell-company signals (no employees, nominee director)"
+        },
+        {
+          "rule": "document_expired",
+          "points": 20,
+          "detail": "Verification document expired"
+        }
+      ],
+      "human_override": null,
+      "final_decision": "REJECT"
+    }
+  ]
+}

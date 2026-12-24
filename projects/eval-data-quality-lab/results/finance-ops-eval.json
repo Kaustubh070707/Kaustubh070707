@@ -1,0 +1,320 @@
+{
+  "cases": 30,
+  "accuracy": 1.0,
+  "false_approve_rate": 0.0,
+  "auto_approved": 10,
+  "held_for_review": 20,
+  "agentic_leverage_accepted_per_review_minute": 0.25,
+  "results": [
+    {
+      "invoice_id": "clean-0",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-1",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-2",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-3",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-4",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-5",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-6",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-7",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-8",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "clean-9",
+      "decision": "APPROVE",
+      "evidence": [],
+      "audit": {
+        "three_way_match": true,
+        "human_review_required": false
+      }
+    },
+    {
+      "invoice_id": "dup-0",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "duplicate invoice"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "dup-1",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "duplicate invoice"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "dup-2",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "duplicate invoice"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "dup-3",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "duplicate invoice"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "dup-4",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "duplicate invoice"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "variance-0",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "price variance vs PO (1200 != 1000)"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "variance-1",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "price variance vs PO (1200 != 1000)"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "variance-2",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "price variance vs PO (1200 != 1000)"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "variance-3",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "price variance vs PO (1200 != 1000)"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "variance-4",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "price variance vs PO (1200 != 1000)"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "over-0",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "over budget limit"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "over-1",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "over budget limit"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "over-2",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "over budget limit"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "over-3",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "over budget limit"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "over-4",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "over budget limit"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "unverified-0",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "vendor not verified"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "unverified-1",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "vendor not verified"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "unverified-2",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "vendor not verified"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "unverified-3",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "vendor not verified"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    },
+    {
+      "invoice_id": "unverified-4",
+      "decision": "HOLD_FOR_REVIEW",
+      "evidence": [
+        "vendor not verified"
+      ],
+      "audit": {
+        "three_way_match": false,
+        "human_review_required": true
+      }
+    }
+  ]
+}

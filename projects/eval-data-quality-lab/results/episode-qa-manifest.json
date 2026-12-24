@@ -1,0 +1,68 @@
+{
+  "dataset_version": "episode-qa-v1",
+  "episodes": 8,
+  "pass": 3,
+  "review": 4,
+  "exclude": 1,
+  "results": [
+    {
+      "episode_id": 0,
+      "score": 100,
+      "verdict": "PASS",
+      "reasons": []
+    },
+    {
+      "episode_id": 1,
+      "score": 100,
+      "verdict": "PASS",
+      "reasons": []
+    },
+    {
+      "episode_id": 2,
+      "score": 100,
+      "verdict": "PASS",
+      "reasons": []
+    },
+    {
+      "episode_id": 3,
+      "score": 70,
+      "verdict": "REVIEW",
+      "reasons": [
+        "camera timestamp gap 2.033s (drift/dropped frames)"
+      ]
+    },
+    {
+      "episode_id": 4,
+      "score": 60,
+      "verdict": "REVIEW",
+      "reasons": [
+        "NaN in joint/action stream"
+      ]
+    },
+    {
+      "episode_id": 5,
+      "score": 75,
+      "verdict": "REVIEW",
+      "reasons": [
+        "frozen tactile channel"
+      ]
+    },
+    {
+      "episode_id": 6,
+      "score": 75,
+      "verdict": "REVIEW",
+      "reasons": [
+        "action spike/jerk 10.86"
+      ]
+    },
+    {
+      "episode_id": 7,
+      "score": 45,
+      "verdict": "EXCLUDE",
+      "reasons": [
+        "camera timestamp gap 0.7s (drift/dropped frames)",
+        "action spike/jerk 1.79"
+      ]
+    }
+  ]
+}

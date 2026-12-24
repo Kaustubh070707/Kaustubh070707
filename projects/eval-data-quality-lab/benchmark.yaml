@@ -1,0 +1,7 @@
+# Fixed benchmark protocol: same tasks, same judge, same run window for every provider.
+tasks: 30 hand-labelled queries with frozen ground truth (src/lab/benchmark.py TASKS)
+providers: [keyword, tfidf, hybrid]
+judge: exact ground-truth match at rank 1 (Precision@1), plus Precision@3
+axes: [correctness, cost_usd, median_latency_ms]
+audit: results/benchmark-audit.jsonl (request, response, judge verdict, latency, cost per cell)
+offline: true  # no API keys required
