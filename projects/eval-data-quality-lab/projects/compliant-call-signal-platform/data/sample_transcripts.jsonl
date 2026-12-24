@@ -1,0 +1,3 @@
+{"call_id": "sample-001", "transcript": "AGENT: Thank you for calling. How can I help today?\nCALLER: I developed a rash after starting Cardivane. Please send medical information and follow up tomorrow.\nAGENT: I will document that and route it for safety review.", "channel": "voice"}
+{"call_id": "sample-002", "turns": [{"speaker": "agent", "text": "How can I help?"}, {"speaker": "caller", "text": "Please check my prior authorization and call me back tomorrow."}], "channel": "voice"}
+{"call_id": "sample-003", "transcript": "CALLER: Thank you, everything is resolved.", "channel": "voice"}
