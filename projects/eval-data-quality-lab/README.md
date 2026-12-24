@@ -54,7 +54,7 @@ Python standard library only.
 
 ## Why
 
-Built while researching YC startups working on agent evaluation, robotics data
-pipelines and compliance decisioning. The common thread across all three:
+Agent evaluation, robotics data pipelines and compliance decisioning share
+one thread:
 labelled ground truth, quality gates before bad inputs reach a model, and
 decisions a human can audit afterwards.
