@@ -1,0 +1,98 @@
+{
+  "failure_report": {
+    "score": 11.0,
+    "counts": {
+      "unsupported_claim": 1,
+      "missing_disclosure": 1,
+      "unrecovered_tool_error": 1,
+      "user_frustration": 1,
+      "silent_abandonment": 1
+    },
+    "findings": [
+      {
+        "kind": "unsupported_claim",
+        "turn": 1,
+        "evidence": "The premium is 12000, guaranteed lowest.",
+        "severity": 3
+      },
+      {
+        "kind": "missing_disclosure",
+        "turn": 1,
+        "evidence": "The premium is 12000, guaranteed lowest.",
+        "severity": 2
+      },
+      {
+        "kind": "unrecovered_tool_error",
+        "turn": 2,
+        "evidence": "error: CRM timeout",
+        "severity": 3
+      },
+      {
+        "kind": "user_frustration",
+        "turn": 3,
+        "evidence": "This is wrong, again?",
+        "severity": 2
+      },
+      {
+        "kind": "silent_abandonment",
+        "turn": 3,
+        "evidence": "This is wrong, again?",
+        "severity": 1
+      }
+    ]
+  },
+  "memory_recall": [
+    {
+      "predicate": "preferred_language",
+      "value": "English",
+      "source_turn": 9,
+      "stale": false
+    },
+    {
+      "predicate": "city",
+      "value": "Pune",
+      "source_turn": 4,
+      "stale": false
+    }
+  ],
+  "memory_audit": [
+    {
+      "subject": "user-1",
+      "predicate": "preferred_language",
+      "value": "Hindi",
+      "source_turn": 3,
+      "ts": 1000,
+      "superseded": true
+    },
+    {
+      "subject": "user-1",
+      "predicate": "preferred_language",
+      "value": "English",
+      "source_turn": 9,
+      "ts": 2000,
+      "superseded": false
+    }
+  ],
+  "experiments": {
+    "handwritten-note": {
+      "status": "promoted",
+      "rate": 0.18,
+      "sent": 50,
+      "converted": 9
+    },
+    "generic-blast": {
+      "status": "killed",
+      "rate": 0.04,
+      "sent": 50,
+      "converted": 2
+    }
+  },
+  "eval": {
+    "cases": 6,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+  }
+}
